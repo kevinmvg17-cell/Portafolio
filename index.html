@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kevin Mendoza Vargas | Ciberseguridad, redes y soporte</title>
+  <meta name="description" content="Portafolio de Kevin Mendoza Vargas, estudiante de Ingeniería en Informática (ITESI) enfocado en ciberseguridad, redes y soporte técnico.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Navegación principal">
+      <a class="logo" href="#inicio">KMV<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#trayectoria">Trayectoria</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <p class="hero-kicker">Hola, mi nombre es</p>
+      <h1 id="hero-title">Kevin Mendoza Vargas.</h1>
+      <h2>Ingeniería en Informática · Ciberseguridad y redes</h2>
+      <p class="hero-value">Protejo y mantengo funcionando la infraestructura: <strong>redes, sistemas operativos, equipos de cómputo y videovigilancia IP</strong>, con la mira puesta en la ciberseguridad.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="docs/CV_Kevin_Mendoza_Vargas.pdf" download>Descargar CV (PDF)</a>
+        <a class="btn" href="#contacto">Contactarme</a>
+        <a class="btn" href="https://github.com/kevinmvg17-cell" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <p class="hero-status"><span class="dot-live" aria-hidden="true"></span> Disponible para prácticas y puestos junior · Dispuesto a reubicarme</p>
+    </section>
+    <section id="proyectos" aria-labelledby="proyectos-title">
+      <h2 class="section-title" id="proyectos-title"><span>01.</span> Proyectos</h2>
+      <div class="projects">
+
+        <article class="project">
+          <img src="assets/img/proyecto-linea-tiempo.webp" alt="Línea del tiempo animada mostrando la etapa de graduación del CECyTE con la foto de la placa" width="1200" height="675" loading="lazy">
+          <div class="project-body">
+            <h3>Línea del tiempo animada</h3>
+            <p>Necesitaba presentar mi trayectoria de forma visual para exponerla en clase. Creé una línea del tiempo interactiva con 13 etapas y fotos, que avanza sola o con el teclado y se adapta a cualquier pantalla.</p>
+            <ul class="badges" aria-label="Tecnologías">
+              <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Animaciones CSS</li>
+            </ul>
+            <div class="project-links">
+              <button class="btn btn-small" type="button" data-modal="linea">Ver detalles</button>
+              <a class="link" href="projects/linea-del-tiempo/">Demo</a>
+              <a class="link" href="https://github.com/kevinmvg17-cell/Portafolio/tree/main/projects/linea-del-tiempo" target="_blank" rel="noopener">Código</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <img src="assets/img/proyecto-camara-ip.webp" alt="Cámara de seguridad IP tipo domo instalada en un muro" width="1200" height="750" loading="lazy">
+          <div class="project-body">
+            <h3>Instalación de videovigilancia IP</h3>
+            <p>Un cliente necesitaba vigilar su propiedad. Instalé y configuré una cámara IP inalámbrica tipo domo: montaje, alimentación eléctrica y conexión a la red, y la entregué funcionando.</p>
+            <ul class="badges" aria-label="Tecnologías">
+              <li>Cámara IP</li><li>Redes Wi-Fi</li><li>Instalación eléctrica</li><li>Atención a clientes</li>
+            </ul>
+            <div class="project-links">
+              <button class="btn btn-small" type="button" data-modal="camara">Ver detalles</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <img src="assets/img/proyecto-tanks.webp" alt="Portada ilustrativa de TANKS! con dos tanques enfrentándose" width="1200" height="750" loading="lazy">
+          <div class="project-body">
+            <h3>TANKS!</h3>
+            <p>Reto de programación del ITESI desarrollado en equipo: un videojuego de tanques para navegador en el que los jugadores se enfrentan en tiempo real.</p>
+            <ul class="badges" aria-label="Tecnologías">
+              <li>HTML5 Canvas</li><li>JavaScript</li><li>WebSocket</li><li>Trabajo en equipo</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project">
+          <img src="assets/img/proyecto-app-agronomia.webp" alt="Portada ilustrativa de la app de gestión de cultivos con surcos sembrados" width="1200" height="750" loading="lazy">
+          <div class="project-body">
+            <h3>App de gestión de cultivos</h3>
+            <p>Elegir qué sembrar suele hacerse "a ojo". Desarrollamos en equipo una aplicación que, a partir de un estudio del suelo, recomienda el cultivo, la semilla y el abono adecuados, muestra las variables del terreno y calcula un estimado de producción.</p>
+            <ul class="badges" aria-label="Temas">
+              <li>Agricultura de precisión</li><li>Estudio de suelo</li><li>Estimación de producción</li><li>Trabajo en equipo</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Vista detallada de proyecto (modal) -->
+    <dialog class="modal" id="project-modal" aria-labelledby="modal-title">
+      <button class="modal-close" type="button" aria-label="Cerrar">&times;</button>
+      <div class="modal-content"></div>
+    </dialog>
+    <section id="habilidades" aria-labelledby="habilidades-title">
+      <h2 class="section-title" id="habilidades-title"><span>02.</span> Stack y habilidades</h2>
+      <div class="skills">
+        <article class="skill-group">
+          <h3>Redes</h3>
+          <ul><li>Cisco Packet Tracer</li><li>Redes LAN</li><li>Videovigilancia IP</li><li>Conexión y pruebas de dispositivos</li></ul>
+        </article>
+        <article class="skill-group">
+          <h3>Sistemas y hardware</h3>
+          <ul><li>Instalación y configuración de sistemas operativos</li><li>Ensamble y diagnóstico de equipos</li><li>Mantenimiento preventivo y correctivo</li><li>Circuitos electrónicos básicos</li></ul>
+        </article>
+        <article class="skill-group">
+          <h3>Seguridad</h3>
+          <ul><li>Fundamentos de ciberseguridad</li><li>Criptografía</li><li>Manejo responsable de datos personales</li></ul>
+        </article>
+        <article class="skill-group">
+          <h3>Bases de datos y web</h3>
+          <ul><li>SQL</li><li>HTML y CSS</li><li>JavaScript (básico)</li></ul>
+        </article>
+        <article class="skill-group">
+          <h3>Herramientas</h3>
+          <ul><li>Git y GitHub</li><li>Paquetería de oficina</li><li>Canva</li></ul>
+        </article>
+        <article class="skill-group">
+          <h3>Idiomas y personales</h3>
+          <ul><li>Español nativo</li><li>Inglés conversacional</li><li>Atención a clientes y ventas</li><li>Trabajo bajo presión</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="trayectoria" aria-labelledby="trayectoria-title">
+      <h2 class="section-title" id="trayectoria-title"><span>03.</span> Trayectoria y formación</h2>
+      <div class="path">
+        <div class="path-col">
+          <h3 class="path-heading">Formación</h3>
+          <ol class="timeline">
+            <li>
+              <span class="when">2023 – 2027 (en curso)</span>
+              <h4>Ingeniería en Informática</h4>
+              <p class="where">Instituto Tecnológico Superior de Irapuato (ITESI)</p>
+              <p>7.º semestre · Promedio 88 · Servicio social concluido en el ITESI. Enfoque en redes, sistemas operativos y ciberseguridad.</p>
+            </li>
+            <li>
+              <span class="when">2020 – 2023</span>
+              <h4>Técnico en Soporte y Mantenimiento de Equipo de Cómputo</h4>
+              <p class="where">CECyTE Guanajuato, Plantel Irapuato II</p>
+              <p>Promedio 96 · Egresé con uno de los mejores promedios de mi generación.</p>
+            </li>
+            <li>
+              <span class="when">2017 – 2020</span>
+              <h4>Telesecundaria 117</h4>
+              <p>Diplomas por desempeño académico y participación en un torneo de ajedrez.</p>
+            </li>
+          </ol>
+        </div>
+        <div class="path-col">
+          <h3 class="path-heading">Experiencia</h3>
+          <ol class="timeline">
+            <li>
+              <span class="when">2026 – Actualidad</span>
+              <h4>Agente de ventas y asesoría · NexoGestión</h4>
+              <p>Asesoro a clientes en trámites de AFORE y resguardo su información personal durante el proceso.</p>
+            </li>
+            <li>
+              <span class="when">2026</span>
+              <h4>Técnico instalador · Trabajo independiente</h4>
+              <p>Instalación y configuración de cámaras de seguridad IP.</p>
+            </li>
+            <li>
+              <span class="when">Actualidad</span>
+              <h4>Salvavidas · Balneario</h4>
+              <p>Responsable de la seguridad de los visitantes en zonas de alberca.</p>
+            </li>
+            <li>
+              <span class="when">Desde la infancia</span>
+              <h4>Producción agrícola y ganadera familiar</h4>
+              <p>Operación de tractor y vehículos de carga y dosificación de insumos en parcela.</p>
+            </li>
+          </ol>
+          <p class="next-goal"><b>Próxima meta:</b> certificación de entrada en ciberseguridad (2027).</p>
+        </div>
+      </div>
+    </section>
+    <section id="contacto" aria-labelledby="contacto-title">
+      <h2 class="section-title" id="contacto-title"><span>04.</span> Contacto</h2>
+      <div class="contact">
+        <div class="contact-info">
+          <p>¿Tienes una vacante de prácticas, un puesto junior o un proyecto de redes o cámaras? Escríbeme y te respondo lo antes posible.</p>
+          <ul class="contact-links">
+            <li><a href="mailto:kevinmvg17@gmail.com">kevinmvg17@gmail.com</a></li>
+            <li><a href="https://github.com/kevinmvg17-cell" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/USUARIO_LINKEDIN" target="_blank" rel="noopener">LinkedIn</a></li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="field">
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" type="text" autocomplete="name" required>
+            <small class="error" aria-live="polite"></small>
+          </div>
+          <div class="field">
+            <label for="correo">Correo electrónico</label>
+            <input id="correo" name="correo" type="email" autocomplete="email" required>
+            <small class="error" aria-live="polite"></small>
+          </div>
+          <div class="field">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+            <small class="error" aria-live="polite"></small>
+          </div>
+          <button class="btn btn-primary" type="submit">Enviar mensaje</button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Kevin Mendoza Vargas · Irapuato, Guanajuato</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
